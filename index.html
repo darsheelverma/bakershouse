@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baker's House | 100% Eggless Home Bakery in Mohammadi, Kheri</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        100% Pure Veg &amp; Eggless Home Bakery &bull; Freshly Baked to Order in Mohammadi, Kheri
+    </div>
+
+    <header class="navbar">
+        <div class="centralbox nav-inner">
+            <a href="index.html" class="brand">
+                <strong class="brand-name">Baker's House</strong>
+                <span class="brand-tag">100% Eggless &bull; Est. 2022</span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+
+            <nav id="nav-links" class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Menu &amp; Gallery</a>
+                <a href="contact.html">Contact</a>
+                <a href="#cake-stand" class="btn btn-primary nav-cta">Order Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="centralbox hero-grid">
+                <div class="hero-copy">
+                    <span class="badge-veg">100% Eggless &amp; Handcrafted</span>
+                    <h1>Celebration cakes baked with warmth &amp; zero eggs.</h1>
+                    <p>
+                        From velvety Dutch chocolate truffles to bespoke floral theme cakes, every creation at Baker's House is freshly whipped in our Mohammadi kitchen by Mrs. Vandana Gupta &amp; Anamika Gupta.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#cake-stand" class="btn btn-primary">Customize Cake</a>
+                        <a href="menu.html" class="btn btn-outline">View Rate Card</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <strong>100%</strong>
+                            <span>Pure Vegetarian</span>
+                        </div>
+                        <div class="stat">
+                            <strong>Since 2022</strong>
+                            <span>Home-Baked Trust</span>
+                        </div>
+                        <div class="stat">
+                            <strong>Fresh</strong>
+                            <span>Made to Order</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Signature Eggless Chocolate Truffle Cake from Baker's House" class="hero-photo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Cake Stand Section -->
+        <section id="cake-stand" class="section-white">
+            <div class="centralbox">
+                <div class="section-head">
+                    <span class="section-kicker">Interactive Cake Stand</span>
+                    <h2>Design Your Celebration Cake</h2>
+                    <p>Pick a signature style, choose your flavour and weight, add a cake message, and check your estimated price before ordering.</p>
+                </div>
+
+                <div class="builder-card">
+                    <div class="cake-showcase">
+                        <div class="showcase-stage">
+                            <img id="active-cake-img" src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=900&q=80" alt="Blush Rose Swirl Cake">
+                        </div>
+                        <div class="design-controls">
+                            <button type="button" id="prev-design" class="btn btn-outline">Previous</button>
+                            <button type="button" id="next-design" class="btn btn-outline">Next</button>
+                        </div>
+                        <div class="design-caption">
+                            <h3 id="active-design-title">Blush Rose Swirl Cake</h3>
+                            <span id="active-design-tag">Signature Buttercream</span>
+                        </div>
+                        <div id="thumb-strip" class="thumb-strip">
+                            <button type="button" class="thumb-btn active" data-index="0">Blush Rose</button>
+                            <button type="button" class="thumb-btn" data-index="1">Truffle Drip</button>
+                            <button type="button" class="thumb-btn" data-index="2">Berry Velvet</button>
+                            <button type="button" class="thumb-btn" data-index="3">Pastel Theme</button>
+                            <button type="button" class="thumb-btn" data-index="4">Garden Floral</button>
+                            <button type="button" class="thumb-btn" data-index="5">Cupcake Box</button>
+                        </div>
+                    </div>
+
+                    <div class="builder-controls">
+                        <div class="control-group">
+                            <span class="control-label">1. Select Flavour</span>
+                            <div id="flavour-grid" class="chip-grid">
+                                <button type="button" class="choice-chip active" data-flavour="Vanilla / Pineapple" data-base="450">
+                                    <strong>Vanilla / Pineapple</strong>
+                                    <span>Classic light sponge &bull; Rs. 450 base</span>
+                                </button>
+                                <button type="button" class="choice-chip" data-flavour="Chocolate Truffle" data-base="550">
+                                    <strong>Chocolate Truffle</strong>
+                                    <span>Rich dark ganache &bull; Rs. 550 base</span>
+                                </button>
+                                <button type="button" class="choice-chip" data-flavour="Red Velvet / Rasmalai" data-base="650">
+                                    <strong>Red Velvet / Rasmalai</strong>
+                                    <span>Festive cream cheese &amp; saffron &bull; Rs. 650 base</span>
+                                </button>
+                                <button type="button" class="choice-chip" data-flavour="Theme / Fondant" data-base="750">
+                                    <strong>Theme / Fondant</strong>
+                                    <span>Custom sculpted toppers &bull; Rs. 750 base</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <span class="control-label">2. Select Size / Pack</span>
+                            <div id="size-grid" class="chip-grid">
+                                <button type="button" class="choice-chip active" data-size="1/2 kg (Serves 5-6)" data-mult="1" data-fixed="0">
+                                    <strong>1/2 kg Cake</strong>
+                                    <span>Serves 5 to 6 guests</span>
+                                </button>
+                                <button type="button" class="choice-chip" data-size="1 kg (Serves 10-12)" data-mult="1.85" data-fixed="0">
+                                    <strong>1 kg Cake</strong>
+                                    <span>Serves 10 to 12 guests</span>
+                                </button>
+                                <button type="button" class="choice-chip" data-size="Mini Bento Box (300g)" data-mult="0" data-fixed="320">
+                                    <strong>Bento Cake Box</strong>
+                                    <span>Cute 300g lunchbox cake &bull; Rs. 320</span>
+                                </button>
+                                <button type="button" class="choice-chip" data-size="Cupcake Box (6 Pcs)" data-mult="0" data-fixed="360">
+                                    <strong>Cupcake Box (6 Pcs)</strong>
+                                    <span>Assorted frosted swirls &bull; Rs. 360</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="row-split">
+                            <div class="control-group">
+                                <span class="control-label">3. Quantity</span>
+                                <div class="qty-box">
+                                    <button type="button" id="qty-minus">-</button>
+                                    <span id="qty-value">1</span>
+                                    <button type="button" id="qty-plus">+</button>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label for="cake-message" class="control-label">4. Message on Cake</label>
+                                <input type="text" id="cake-message" class="text-input" placeholder="Happy Birthday Aarav!" maxlength="45">
+                            </div>
+                        </div>
+
+                        <div class="order-summary-bar">
+                            <div class="price-tag">
+                                <span>Estimated Total</span>
+                                <strong id="estimated-price">Rs. 450</strong>
+                            </div>
+                            <button type="button" id="summary-btn" class="btn btn-leaf">Show Order Summary</button>
+                        </div>
+
+                        <div id="order-receipt" class="order-receipt hidden">
+                            <h3>Your Custom Selection</h3>
+                            <p id="receipt-text"></p>
+                            <a href="tel:+918707015286" class="btn btn-primary">Call +91 87070 15286 to Confirm</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Menu Highlights -->
+        <section class="section-blush">
+            <div class="centralbox">
+                <div class="section-head">
+                    <span class="section-kicker">Fresh From Our Oven</span>
+                    <h2>Popular Eggless Favourites</h2>
+                    <p>Every cake is baked fresh after order confirmation with zero eggs and zero premix additives.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Dutch Chocolate Truffle Cake">
+                        <div class="card-body">
+                            <h3>Dutch Chocolate Truffle</h3>
+                            <p>Rich dark chocolate ganache layered over soft eggless chocolate sponge.</p>
+                            <strong class="price-label">From Rs. 550</strong>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&w=900&q=80" alt="Red Velvet and Rasmalai Fusion Cake">
+                        <div class="card-body">
+                            <h3>Red Velvet &amp; Rasmalai</h3>
+                            <p>Festive cream cheese frosting and saffron rasmalai flavours for special occasions.</p>
+                            <strong class="price-label">From Rs. 650</strong>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=900&q=80" alt="Swirled Cupcake Gift Box">
+                        <div class="card-body">
+                            <h3>Bento &amp; Cupcake Boxes</h3>
+                            <p>Cute 300g lunchbox cakes and boxes of 4 or 6 frosted cupcakes for gifting.</p>
+                            <strong class="price-label">From Rs. 250</strong>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="center-action">
+                    <a href="menu.html" class="btn btn-primary">Explore Full Menu &amp; Lookbook</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opening Hours & Quick Contact -->
+        <section class="section-white">
+            <div class="centralbox split-box">
+                <div>
+                    <span class="section-kicker">Visit &amp; Order</span>
+                    <h2>Pickup &amp; Order Hours</h2>
+                    <p>Please place custom cake orders at least 24 hours in advance so we can bake everything fresh in Mohammadi, Lakhimpur Kheri.</p>
+                    <ul class="info-list">
+                        <li><strong>Hours:</strong> Daily, 10:00 AM &ndash; 8:30 PM</li>
+                        <li><strong>Phone &amp; WhatsApp:</strong> +91 87070 15286</li>
+                        <li><strong>Location:</strong> Mohammadi, Lakhimpur Kheri, Uttar Pradesh</li>
+                    </ul>
+                </div>
+                <div class="cta-panel">
+                    <h3>Planning a Birthday or Anniversary?</h3>
+                    <p>Tell us your occasion, preferred flavour, and date on our inquiry page or call us directly.</p>
+                    <div class="hero-actions">
+                        <a href="contact.html" class="btn btn-leaf">Send Custom Inquiry</a>
+                        <a href="tel:+918707015286" class="btn btn-outline">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="centralbox">
+            <strong class="footer-title">Baker's House</strong>
+            <p>100% Eggless Home Bakery by Mrs. Vandana Gupta &amp; Anamika Gupta &bull; Mohammadi, Lakhimpur Kheri, Uttar Pradesh</p>
+            <p>
+                <a href="tel:+918707015286">Phone: +91 87070 15286</a> &bull;
+                <a href="https://instagram.com/bakers.house.home">Instagram: @bakers.house.home</a> &bull;
+                <a href="https://www.google.com/maps/search/?api=1&query=Mohammadi+Kheri+Uttar+Pradesh">Google Maps</a>
+            </p>
+            <p class="copyright">&copy; 2022&ndash;2026 Baker's House. Baked fresh with love.</p>
+        </div>
+    </footer>
+
+    <div class="sticky-cta-bar">
+        <a href="tel:+918707015286" class="btn btn-outline">Call Now</a>
+        <a href="https://wa.me/918707015286" class="btn btn-leaf">WhatsApp Us</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

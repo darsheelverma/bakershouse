@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Orders | Baker's House Eggless Home Bakery</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        100% Pure Veg &amp; Eggless Home Bakery &bull; Freshly Baked to Order in Mohammadi, Kheri
+    </div>
+
+    <header class="navbar">
+        <div class="centralbox nav-inner">
+            <a href="index.html" class="brand">
+                <strong class="brand-name">Baker's House</strong>
+                <span class="brand-tag">100% Eggless &bull; Est. 2022</span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+
+            <nav id="nav-links" class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Menu &amp; Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="index.html#cake-stand" class="btn btn-primary nav-cta">Order Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="centralbox">
+                <span class="section-kicker">Place An Order</span>
+                <h1>Visit Us in Mohammadi, Kheri</h1>
+                <p>Please place custom cake orders at least 24 hours in advance so we can bake everything fresh for you.</p>
+            </div>
+        </section>
+
+        <section class="section-white">
+            <div class="centralbox contact-grid">
+                <div class="info-card">
+                    <h2>Baker's House Studio</h2>
+                    <ul class="contact-details">
+                        <li>
+                            <strong>Phone &amp; WhatsApp</strong>
+                            <a href="tel:+918707015286">+91 87070 15286</a>
+                        </li>
+                        <li>
+                            <strong>Instagram</strong>
+                            <a href="https://instagram.com/bakers.house.home">@bakers.house.home</a>
+                        </li>
+                        <li>
+                            <strong>Location</strong>
+                            <span>Mohammadi, Lakhimpur Kheri, Uttar Pradesh</span>
+                        </li>
+                        <li>
+                            <strong>Pickup &amp; Order Hours</strong>
+                            <span>Daily: 10:00 AM &ndash; 8:30 PM</span>
+                        </li>
+                    </ul>
+
+                    <div class="hero-actions">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Mohammadi+Kheri+Uttar+Pradesh" class="btn btn-outline">Open Google Maps</a>
+                        <a href="https://wa.me/918707015286" class="btn btn-primary">Chat on WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <h2>Quick Custom Inquiry</h2>
+                    <p>Send us your occasion, preferred flavour, weight, and event date.</p>
+
+                    <form id="contact-form" class="form-stack" action="mailto:bakershouse.mohammadi@example.com?subject=Cake%20Inquiry">
+                        <div class="form-field">
+                            <label for="cust-name">Your Full Name</label>
+                            <input type="text" id="cust-name" name="Customer Name" class="text-input" minlength="2" maxlength="50" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="cust-email">Email Address</label>
+                            <input type="email" id="cust-email" name="Customer Email" class="text-input" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="cake-weight">Approximate Weight (in kg)</label>
+                            <input type="number" id="cake-weight" name="Weight in kg" class="text-input" value="1" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="theme-color">Preferred Theme Colour</label>
+                            <input type="color" id="theme-color" name="Theme Colour" class="color-input" value="#d2456b">
+                        </div>
+
+                        <div class="form-field">
+                            <span class="control-label">Order Type</span>
+                            <div class="radio-row">
+                                <label><input type="radio" name="Order Type" value="Pickup" checked> Studio Pickup</label>
+                                <label><input type="radio" name="Order Type" value="Local Delivery"> Local Delivery</label>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="cust-notes">Occasion, Event Date &amp; Cake Details</label>
+                            <input type="text" id="cust-notes" name="Cake Details" class="text-input" minlength="5" maxlength="160" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label><input type="checkbox" name="Eggless Confirmed" value="Yes" required> I understand all items are 100% eggless and baked fresh to order.</label>
+                        </div>
+
+                        <p id="form-feedback" class="form-feedback"></p>
+
+                        <button type="submit" class="btn btn-leaf">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="centralbox">
+            <strong class="footer-title">Baker's House</strong>
+            <p>100% Eggless Home Bakery by Mrs. Vandana Gupta &amp; Anamika Gupta &bull; Mohammadi, Lakhimpur Kheri, Uttar Pradesh</p>
+            <p>
+                <a href="tel:+918707015286">Phone: +91 87070 15286</a> &bull;
+                <a href="https://instagram.com/bakers.house.home">Instagram: @bakers.house.home</a> &bull;
+                <a href="https://www.google.com/maps/search/?api=1&query=Mohammadi+Kheri+Uttar+Pradesh">Google Maps</a>
+            </p>
+            <p class="copyright">&copy; 2022&ndash;2026 Baker's House. Baked fresh with love.</p>
+        </div>
+    </footer>
+
+    <div class="sticky-cta-bar">
+        <a href="tel:+918707015286" class="btn btn-outline">Call Now</a>
+        <a href="https://wa.me/918707015286" class="btn btn-leaf">WhatsApp Us</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
